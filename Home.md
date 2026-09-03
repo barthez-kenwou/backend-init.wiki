@@ -208,15 +208,3 @@ Express 4 · TypeScript · MongoDB + Prisma · Redis · BullMQ · MinIO/S3 ·
 Nodemailer · Vitest · Docker Compose · OpenAPI 3 · Winston
 
 ---
-
-## Contributing
-
-See [CONTRIBUTING.md](./CONTRIBUTING.md) and the
-[Code of Conduct](./CODE_OF_CONDUCT.md).  
-Security reports: [SECURITY.md](./SECURITY.md).  
-Changelog: [CHANGELOG.md](./CHANGELOG.md).
-
-## License
-
-MIT © 2024–2026 [Barthez Kenwou](https://github.com/barthez-kenwou) — see
-[LICENSE](./LICENSE).
